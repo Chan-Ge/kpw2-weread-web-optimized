@@ -2,6 +2,12 @@
 
 面向 Kindle Paperwhite 2 的微信读书网页版增强源码。实测组合为 **KPW2 / 固件 5.12.2.2**，需要已越狱、能运行 KUAL 或书库脚本，并使用 Mesquite 浏览器。KPW3 和 Voyage 尚待实机验证。
 
+## 下载安装包
+
+下载 Releases 里的 `kpw2-weread-web-optimized-v1.0.0.zip`，按包内的《安装与恢复》把 `documents`、`extensions` 和 `weread-beauty` 合并到 Kindle 根目录。整包包含启动器、阅读界面、配套组件和 KUAL 菜单，可直接安装。硬件全刷需要设备上已有兼容的 FBInk。
+
+[下载 KPW2 安装包](https://github.com/Chan-Ge/kpw2-weread-web-optimized/releases/latest)
+
 ## 功能
 
 - 全屏正文、点按与滑动翻页、章节进度与东八区时钟
